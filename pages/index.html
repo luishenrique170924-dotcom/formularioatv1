@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Formulario de Inscrição</h1>
+
+    <form id="form-inscricao">
+    <label for="">Nome:</label>
+    <input type="text" id="nome">
+    <br>
+    <label for="">Idade:</label>
+    <input type="number" id="idade">
+    <br>
+    <label>Nivel de experiência (1 a 10):</label>
+    <input type="number" id="nivel">
+
+    
+    <button type="button" onclick="validar()">Validar</button>
+
+    </form>
+    <p id="mensagem"></p>
+
+    <!--Desafio 01-->
+     <h1>Desconto</h1>
+
+    <form id="form-desconto">
+    <label for="">Idade:</label>
+    <input type="number" id="numero">
+    <label for="">Estudante:</label>
+    <input type="text" id="estado">
+
+    <button type="button" onclick="descontaco()">Validar</button>
+
+    </form>
+    <p id="alerta"></p>
+
+    
+    <!--Desafio 02-->
+
+    <h1>Cadastro de Usuário</h1>
+    <form>
+        <label for="name">Nome:</label>
+        <br>
+        <input type="text" id="name">
+        <br>
+
+        <label for="senha">Senha:</label><br>
+        <input type="password" id="senha">
+        <br>
+
+        <label for="confirmarSenha">Confirmar Senha:</label><br>
+        <input type="password" id="confirmarSenha">
+        <br>
+
+        <button type="button" onclick="validar1()">Validar Cadastro</button>
+    </form>
+
+    <p id="mensagem1"></p>
+    <!--Desafio 03-->
+     <h1>Bouncer</h1>
+
+     <form id="boun">
+     <label for="">Nome:</label>
+     <input type="text" id="name">
+     <label for="">Idade:</label>
+     <input type="number" id="num">
+
+     <button type="button" onclick="bouncer()">Validar</button>
+
+     </form>
+     <p id="palavra"></p>
+
+
+
+
+
+
+    <script src="/script/index.js"></script> 
+</body>
+</html>
